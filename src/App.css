@@ -41,7 +41,7 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: center; /* ✅ perfect centering */
+  align-items: center; /*  perfect centering */
 }
 
 /* QUOTE screen */
@@ -131,7 +131,7 @@ button {
 .input-row {
   display: flex;
   gap: 10px;
-  align-items: center;   /* ✅ center vertically */
+  align-items: center;   /*  center vertically */
   justify-content: center;
   width: 100%;
 }
@@ -161,7 +161,7 @@ button {
 
 /* Enter button: same slow fade-in + not full width in chat row */
 .input-row .enter-button {
-  width: auto;                 /* ✅ don't stretch */
+  width: auto;                 /*  don't stretch */
   min-width: 110px;
   padding: 0.75rem 1.25rem;    /* tighter like your mock */
   animation: fadeIn 1.2s ease-in-out;
